@@ -1,14 +1,19 @@
-"""One line, real laughs: life with AI assistants (<=140 chars)."""
+"""One funny line about daily life with AI assistants."""
+
 import os
 
-LINE = "My AI remembers every word I've said, just not why I opened the fridge. Honestly, same."
+LINE = (
+    "Living with AI assistants means I now say 'per my last prompt' "
+    "to a toaster that has never once replied, and I wait anyway."
+)
 
 
 def main() -> None:
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
-    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+    with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as fh:
+        fh.write(LINE + "\n")
+    print(LINE)
 
 
 if __name__ == "__main__":
